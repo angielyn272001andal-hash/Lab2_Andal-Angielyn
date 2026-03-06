@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NextGen Innovators</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f3e8ff;
+        }
+
+        header, footer {
+            background-color: #d8b4fe;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #c084fc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav label {
+            background: white;
+            border: none;
+            padding: 8px 15px;
+            margin: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        nav label:hover {
+            background-color: #ede9fe;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        form {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+        }
+
+        button.submit-btn {
+            background-color: #a855f7;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button.submit-btn:hover {
+            background-color: #9333ea;
+        }
+
+        /* Radio button pages */
+        #registrationPage, #loginPage, #mainPage {
+            display: none;
+        }
+
+        #reg:checked ~ #registrationPage,
+        #login:checked ~ #loginPage,
+        #main:checked ~ #mainPage {
+            display: block;
+        }
+
+        .content-section {
+            display: none;
+        }
+
+        #home:checked ~ #mainPage section#home,
+        #about:checked ~ #mainPage section#about,
+        #contact:checked ~ #mainPage section#contact {
+            display: block;
+        }
+
+        .back-btn {
+            background-color: #a855f7;
+            color: white;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .back-btn:hover {
+            background-color: #9333ea;
+        }
+
+        img {
+            width: 200px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <input type="radio" name="page" id="reg" checked hidden>
+    <input type="radio" name="page" id="login" hidden>
+    <input type="radio" name="page" id="main" hidden>
+
+    <input type="radio" name="section" id="home" checked hidden>
+    <input type="radio" name="section" id="about" hidden>
+    <input type="radio" name="section" id="contact" hidden>
+
+   
+    <div class="container" id="registrationPage">
+        <h1>Registration Form</h1>
+        <form>
+            <label>Name:</label>
+            <input type="text" required>
+
+            <label>Email:</label>
+            <input type="email" required>
+
+            <label>Password:</label>
+            <input type="password" required>
+
+            <label>Birthdate:</label>
+            <input type="date" required>
+
+            <label>Age:</label>
+            <input type="number" required>
+
+            <button type="button" class="submit-btn" onclick="document.getElementById('login').checked = true;">Register</button>
+        </form>
+    </div>
+
+    <div class="container" id="loginPage">
+        <h1>Login Form</h1>
+        <form>
+            <label>Email:</label>
+            <input type="email" required>
+
+            <label>Password:</label>
+            <input type="password" required>
+
+            <button type="button" class="submit-btn" onclick="document.getElementById('main').checked = true;">Login</button>
+        </form>
+    </div>
+
+    <div id="mainPage">
+        <header>
+            <h1>NextGen Innovators</h1>
+        </header>
+
+        <nav>
+            <label for="home">Home</label>
+            <label for="about">About</label>
+            <label for="contact">Contact</label>
+        </nav>
+
+        <section id="home" class="content-section">
+            <h2>Group Members</h2>
+            <img src="https://scontent.fmnl16-1.fna.fbcdn.net/v/t1.15752-9/642426674_26047911934866636_7735765810510659461_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeESjbx8JxTrMHDkapE0H28jSI476GQ5kvxIjjvoZDmS_AfBG1P1iajjkFlSaSBWK0BfPJMKPevov201woPpu1-p&_nc_ohc=nHRvo-VvWtgQ7kNvwHcbCGk&_nc_oc=AdkrtDyku2Oei7PAAr2Eo5sAiIZezCteGfHgpaMERiD_r9qbIZRi5sifcz9Ii72N0Hk&_nc_zt=23&_nc_ht=scontent.fmnl16-1.fna&_nc_ss=8&oh=03_Q7cD4wEf1ILI9scgg-g_K41wR2BRC69ZgtbaeK61TuZVeM_YGw&oe=69CF40E6" alt="Group placeholder image">
+            <ul>
+                <li>Jhamelle Romanos</li>
+                <li>Khernie Nhatan Neil Samson</li>
+                <li>Angielyn Andal</li>
+                <li>Ian Kyl Ibong</li>
+                <li>Rochelle Navarro</li>
+                <li>Samanta Allyson Senires</li>
+            </ul>
+            <h3>Group Motto</h3>
+            <p>"Strive for excellence and grow together."</p>
+        </section>
+
+        <section id="about" class="content-section">
+            <h2>About the Members</h2>
+            <p><strong>Jhamelle Romanos:</strong> Aspiring Web Developer and IT Specialist...</p>
+            <p><strong>Khernie Nhatan Neil Samson:</strong> Future professional in web development...</p>
+            <p><strong>Angielyn Andal:</strong> Motivated future Web Developer and IT Specialist...</p>
+            <p><strong>Ian Kyl Ibong:</strong> Strong interest in coding, database management...</p>
+            <p><strong>Rochelle Navarro:</strong> Aspiring IT Specialist and Web Developer...</p>
+            <p><strong>Samanta Allyson Senires:</strong> Aspiring IT Specialist and Web Developer...</p>
+            
+        </section>
+
+        <section id="contact" class="content-section">
+            <h2>Contact Information</h2>
+            <ol>
+                <li>Email: NexGenInnovators@email.com</li>
+                <li>Phone: 09123456789</li>
+                <li>Location: Pateros Technological College</li>
+            </ol>
+            
+        </section>
+
+        <footer>
+            <p>&copy; 2026 My Personal Page. All rights reserved.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
